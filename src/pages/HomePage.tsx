@@ -1,9 +1,15 @@
-import React from 'react'
+import React from "react";
+import NavBar from "../components/NavBar";
 
 const HomePage = () => {
   return (
-    <div>HomePage</div>
-  )
-}
+    <div
+      className="page"
+      style={{ backgroundColor: "#111", overflow: "hidden" }}
+    >
+      <NavBar />
+    </div>
+  );
+};
 
-export default HomePage
+export default HomePage;
