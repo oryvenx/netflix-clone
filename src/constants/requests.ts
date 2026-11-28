@@ -1,4 +1,4 @@
-export const requests = {
+export const moviesApiRequests = {
     fetchAllMovies: '/movies',
     login: '/users/login',
     register: '/users/register',

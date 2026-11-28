@@ -1,8 +1,8 @@
 import React from 'react'
-
+import '../styles/Banner.css'
 const Banner = () => {
   return (
-    <div>Banner</div>
+    <div className='banner'>Banner</div>
   )
 }
 
